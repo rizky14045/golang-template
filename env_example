@@ -1,0 +1,13 @@
+APP_NAME=template
+APP_ENV=local
+APP_DEBUG=true
+
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_USER=root
+DB_PASSWORD=root
+DB_NAME=template_golang
+
+PORT=8070
+
+JWT_SECRET=12333123123
